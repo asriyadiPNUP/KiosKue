@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustrasi roti bulat isi pisang">
+  <defs>
+    <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1CF9E"/><stop offset="1" stop-color="#D89B5C"/>
+    </linearGradient>
+    <linearGradient id="crust2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9B77C"/><stop offset="1" stop-color="#C98A4B"/>
+    </linearGradient>
+    <linearGradient id="choc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A5236"/><stop offset="1" stop-color="#5C3E2A"/>
+    </linearGradient>
+    <linearGradient id="icing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E08A68"/><stop offset="1" stop-color="#D87355"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="28" fill="#F6EDE0"/>
+  <ellipse cx="200" cy="232" rx="130" ry="18" fill="#E5D3B3" opacity="0.55"/>
+  <circle cx="200" cy="164" r="80" fill="url(#crust)"/>
+  <path d="M126 148 Q200 124 274 148" fill="none" stroke="#C98A4B" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+  <ellipse cx="200" cy="156" rx="44" ry="16" fill="#F2D488"/>
+  <ellipse cx="200" cy="156" rx="44" ry="16" fill="none" stroke="#E0A85E" stroke-width="4" opacity="0.8"/>
+  <circle cx="182" cy="120" r="4" fill="#FAE7C8" opacity="0.9"/>
+  <circle cx="216" cy="114" r="3.5" fill="#FAE7C8" opacity="0.9"/>
+  <circle cx="238" cy="132" r="4" fill="#FAE7C8" opacity="0.9"/>
+  <circle cx="164" cy="132" r="3.5" fill="#FAE7C8" opacity="0.9"/>
+  <circle cx="200" cy="108" r="3.5" fill="#FAE7C8" opacity="0.9"/>
+</svg>

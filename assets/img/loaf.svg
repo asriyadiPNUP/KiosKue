@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustrasi roti tawar">
+  <defs>
+    <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1CF9E"/><stop offset="1" stop-color="#D89B5C"/>
+    </linearGradient>
+    <linearGradient id="crust2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9B77C"/><stop offset="1" stop-color="#C98A4B"/>
+    </linearGradient>
+    <linearGradient id="choc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A5236"/><stop offset="1" stop-color="#5C3E2A"/>
+    </linearGradient>
+    <linearGradient id="icing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E08A68"/><stop offset="1" stop-color="#D87355"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="28" fill="#F6EDE0"/>
+  <ellipse cx="200" cy="232" rx="130" ry="18" fill="#E5D3B3" opacity="0.55"/>
+  <path d="M112 218 L112 178 Q112 116 200 116 Q288 116 288 178 L288 218 Q288 226 278 226 L122 226 Q112 226 112 218 Z" fill="url(#crust)"/>
+  <path d="M132 168 Q160 138 200 136 Q240 138 268 168" fill="none" stroke="#C98A4B" stroke-width="7" stroke-linecap="round" opacity="0.7"/>
+  <path d="M150 190 Q200 172 250 190" fill="none" stroke="#C98A4B" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  <ellipse cx="163" cy="132" rx="26" ry="9" fill="#FAE7C8" opacity="0.7" transform="rotate(-16 163 132)"/>
+  <path d="M318 96 Q330 78 322 62" fill="none" stroke="#8B865C" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+  <path d="M336 104 Q352 92 348 74" fill="none" stroke="#8B865C" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+  <ellipse cx="312" cy="118" rx="14" ry="7" fill="#8B865C" transform="rotate(-24 312 118)"/>
+</svg>

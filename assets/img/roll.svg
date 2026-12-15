@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustrasi roti gulung">
+  <defs>
+    <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1CF9E"/><stop offset="1" stop-color="#D89B5C"/>
+    </linearGradient>
+    <linearGradient id="crust2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9B77C"/><stop offset="1" stop-color="#C98A4B"/>
+    </linearGradient>
+    <linearGradient id="choc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A5236"/><stop offset="1" stop-color="#5C3E2A"/>
+    </linearGradient>
+    <linearGradient id="icing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E08A68"/><stop offset="1" stop-color="#D87355"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="28" fill="#F6EDE0"/>
+  <ellipse cx="200" cy="232" rx="130" ry="18" fill="#E5D3B3" opacity="0.55"/>
+  <circle cx="200" cy="166" r="72" fill="#EFC28B"/>
+  <circle cx="200" cy="166" r="52" fill="none" stroke="#B97B4E" stroke-width="14"/>
+  <circle cx="200" cy="166" r="26" fill="none" stroke="#B97B4E" stroke-width="12"/>
+  <circle cx="200" cy="166" r="8" fill="#8A5A36"/>
+  <path d="M142 130 Q170 108 208 112 Q246 116 258 142" fill="none" stroke="#FAF6EF" stroke-width="10" stroke-linecap="round" opacity="0.8"/>
+  <path d="M148 210 Q176 228 216 224" fill="none" stroke="#FAF6EF" stroke-width="10" stroke-linecap="round" opacity="0.65"/>
+  <ellipse cx="176" cy="146" rx="18" ry="7" fill="#FAE7C8" opacity="0.5" transform="rotate(-18 176 146)"/>
+</svg>

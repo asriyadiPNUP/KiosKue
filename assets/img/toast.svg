@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustrasi roti bakar srikaya">
+  <defs>
+    <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1CF9E"/><stop offset="1" stop-color="#D89B5C"/>
+    </linearGradient>
+    <linearGradient id="crust2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9B77C"/><stop offset="1" stop-color="#C98A4B"/>
+    </linearGradient>
+    <linearGradient id="choc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A5236"/><stop offset="1" stop-color="#5C3E2A"/>
+    </linearGradient>
+    <linearGradient id="icing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E08A68"/><stop offset="1" stop-color="#D87355"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="28" fill="#F6EDE0"/>
+  <ellipse cx="200" cy="232" rx="130" ry="18" fill="#E5D3B3" opacity="0.55"/>
+  <rect x="168" y="96" width="118" height="118" rx="20" fill="url(#crust2)" transform="rotate(7 227 155)"/>
+  <rect x="116" y="112" width="172" height="112" rx="20" fill="url(#crust)"/>
+  <rect x="128" y="124" width="148" height="24" rx="12" fill="#F6DFB2" opacity="0.85"/>
+  <ellipse cx="200" cy="172" rx="56" ry="24" fill="#B97B4E"/>
+  <path d="M156 168 Q200 150 244 168 Q200 186 156 168 Z" fill="#8A5A36"/>
+  <ellipse cx="186" cy="164" rx="12" ry="5" fill="#FAE7C8" opacity="0.5"/>
+  <circle cx="292" cy="220" r="10" fill="#D87355" opacity="0.85"/>
+  <circle cx="310" cy="204" r="7" fill="#8B865C" opacity="0.85"/>
+</svg>

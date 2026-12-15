@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustrasi roti cokelat">
+  <defs>
+    <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1CF9E"/><stop offset="1" stop-color="#D89B5C"/>
+    </linearGradient>
+    <linearGradient id="crust2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9B77C"/><stop offset="1" stop-color="#C98A4B"/>
+    </linearGradient>
+    <linearGradient id="choc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A5236"/><stop offset="1" stop-color="#5C3E2A"/>
+    </linearGradient>
+    <linearGradient id="icing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E08A68"/><stop offset="1" stop-color="#D87355"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="28" fill="#F6EDE0"/>
+  <ellipse cx="200" cy="232" rx="130" ry="18" fill="#E5D3B3" opacity="0.55"/>
+  <circle cx="200" cy="162" r="80" fill="url(#crust2)"/>
+  <path d="M140 132 Q170 118 200 130 Q232 142 260 126" fill="none" stroke="url(#choc)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M132 160 Q166 146 200 158 Q236 170 268 154" fill="none" stroke="url(#choc)" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+  <path d="M148 188 Q176 176 204 186 Q232 196 252 184" fill="none" stroke="url(#choc)" stroke-width="9" stroke-linecap="round" opacity="0.75"/>
+  <circle cx="176" cy="112" r="6" fill="#5C3E2A"/>
+  <circle cx="226" cy="106" r="5" fill="#5C3E2A"/>
+  <circle cx="252" cy="150" r="5" fill="#5C3E2A" opacity="0.85"/>
+  <circle cx="152" cy="150" r="5" fill="#5C3E2A" opacity="0.85"/>
+  <ellipse cx="176" cy="140" rx="14" ry="6" fill="#FAE7C8" opacity="0.45" transform="rotate(-14 176 140)"/>
+</svg>

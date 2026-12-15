@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustrasi bolu kukus pandan">
+  <defs>
+    <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1CF9E"/><stop offset="1" stop-color="#D89B5C"/>
+    </linearGradient>
+    <linearGradient id="crust2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9B77C"/><stop offset="1" stop-color="#C98A4B"/>
+    </linearGradient>
+    <linearGradient id="choc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A5236"/><stop offset="1" stop-color="#5C3E2A"/>
+    </linearGradient>
+    <linearGradient id="icing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E08A68"/><stop offset="1" stop-color="#D87355"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="28" fill="#F6EDE0"/>
+  <ellipse cx="200" cy="232" rx="130" ry="18" fill="#E5D3B3" opacity="0.55"/>
+  <path d="M144 168 L256 168 L246 226 L154 226 Z" fill="#F3E3C3"/>
+  <path d="M164 168 L160 226 M200 168 L200 226 M236 168 L240 226" stroke="#E0C894" stroke-width="5" opacity="0.9"/>
+  <path d="M144 168 Q200 96 256 168 Z" fill="#A9B87F"/>
+  <path d="M162 152 Q200 116 238 152" fill="none" stroke="#8B865C" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="182" cy="140" r="4" fill="#FAF6EF" opacity="0.9"/>
+  <circle cx="214" cy="134" r="4" fill="#FAF6EF" opacity="0.9"/>
+  <circle cx="200" cy="152" r="4" fill="#FAF6EF" opacity="0.9"/>
+  <ellipse cx="178" cy="124" rx="14" ry="6" fill="#FAF6EF" opacity="0.4" transform="rotate(-16 178 124)"/>
+</svg>

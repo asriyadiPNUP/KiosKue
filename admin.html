@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin — Makassar Bakery (Demo)</title>
+  <meta name="description" content="Dashboard admin demo untuk Makassar Bakery. Kelola produk dan artikel microblog — data tersimpan di localStorage browser.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+  <p class="warn-banner" id="warn-banner" role="note">
+    <span>Mode demonstrasi — login ini hanya menyimpan status di sessionStorage dan <u>bukan</u> autentikasi produksi yang aman. Jangan gunakan data sungguhan di sini.</span>
+    <button type="button" id="warn-dismiss">Mengerti</button>
+  </p>
+
+  <div class="error-banner" id="storage-error" role="alert" hidden>
+    Penyimpanan browser (localStorage) tidak tersedia — perubahan tidak akan tersimpan. Tutup mode privat atau aktifkan penyimpanan situs.
+  </div>
+
+  <!-- ================= Login ================= -->
+  <div class="login-wrap" id="login-view">
+    <div class="login-card">
+      <div class="brand">
+        <img src="assets/img/logo.svg" alt="">
+        <span>Makassar Bakery <span style="color:var(--terra-ink)">Admin</span></span>
+      </div>
+      <h1>Masuk ke Dashboard</h1>
+      <p class="sub">Kelola produk dan artikel microblog demo. Login ini hanya untuk demonstrasi.</p>
+
+      <div class="form-error" id="login-error" role="alert">Username atau password salah. Coba kredensial demo di bawah.</div>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="login-user">Username</label>
+          <input type="text" id="login-user" name="username" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="login-pass">Password</label>
+          <input type="password" id="login-pass" name="password" autocomplete="current-password" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%" id="login-submit">Masuk</button>
+      </form>
+
+      <div class="login-hint">
+        <strong>Kredensial demo:</strong> username <code>admin</code> &middot; password <code>bakery25</code><br>
+        Status login disimpan di sessionStorage dan hilang saat tab ditutup.
+      </div>
+
+      <div class="login-foot">
+        <a href="index.html">&larr; Kembali ke situs</a>
+        <span style="color:var(--muted)">Bukan autentikasi produksi</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= Dashboard ================= -->
+  <div class="admin-layout" id="admin-view" hidden>
+
+    <div class="menu-backdrop" id="menu-backdrop"></div>
+
+    <aside class="sidebar" id="sidebar" aria-label="Menu admin">
+      <div class="brand">
+        <img src="assets/img/logo.svg" alt="">
+        <span>Makassar Bakery</span>
+      </div>
+      <nav aria-label="Navigasi admin">
+        <button type="button" data-view="dashboard" aria-current="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+          Ringkasan
+        </button>
+        <button type="button" data-view="products">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 8h14l-1.3 11a2 2 0 0 1-2 1.8H8.3a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 11V7a3 3 0 0 1 6 0v4"/></svg>
+          Produk
+        </button>
+        <button type="button" data-view="posts">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 5.5A1.5 1.5 0 0 1 6.5 4h11A1.5 1.5 0 0 1 19 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 18.5v-13Z"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg>
+          Artikel Blog
+        </button>
+        <button type="button" data-view="data">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="2.6"/><path d="M5 6v12c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6V6"/><path d="M5 12c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6"/></svg>
+          Data Demo
+        </button>
+      </nav>
+      <div class="sidebar-foot">
+        <a class="btn btn-ghost" style="color:#F1EBDD;border-color:rgba(255,255,255,.3)" href="index.html">Lihat Situs</a>
+        <button type="button" class="btn btn-danger" id="logout-btn">Keluar</button>
+        <p class="storage-note">Data demo disimpan di localStorage browser ini, bukan di database.</p>
+      </div>
+    </aside>
+
+    <div>
+      <div class="mobile-topbar">
+        <span class="brand"><img src="assets/img/logo.svg" alt=""> Admin Demo</span>
+        <button type="button" id="menu-toggle" aria-label="Buka menu admin" aria-controls="sidebar" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+
+      <main class="admin-main">
+
+        <!-- ===== Dashboard view ===== -->
+        <section class="view active" id="view-dashboard" aria-labelledby="dash-title">
+          <header class="topbar">
+            <h1 id="dash-title">Ringkasan</h1>
+            <div class="topbar-actions">
+              <a class="btn btn-outline btn-sm" href="index.html">Lihat Situs</a>
+            </div>
+          </header>
+
+          <div class="stats-grid" id="stats-grid">
+            <div class="stat-card"><p class="num terra" id="stat-products">–</p><p class="lbl">Produk aktif</p></div>
+            <div class="stat-card"><p class="num" id="stat-posts">–</p><p class="lbl">Artikel blog</p></div>
+            <div class="stat-card"><p class="num" id="stat-cats">–</p><p class="lbl">Kategori produk</p></div>
+            <div class="stat-card"><p class="num" id="stat-updated" style="font-size:1.05rem;padding-top:.45rem">–</p><p class="lbl">Terakhir diperbarui</p></div>
+          </div>
+
+          <div class="quick-actions">
+            <button type="button" class="btn btn-primary" data-goto="products" data-open-new="product">+ Tambah Produk</button>
+            <button type="button" class="btn btn-outline" data-goto="posts" data-open-new="post">+ Tulis Artikel</button>
+            <button type="button" class="btn btn-ghost" data-goto="data">Reset Data Demo</button>
+          </div>
+
+          <div class="panel">
+            <h2>Aktivitas terakhir</h2>
+            <ul class="activity-list" id="activity-list"></ul>
+          </div>
+
+          <div class="panel">
+            <h2>Cara kerja dashboard demo ini</h2>
+            <p style="font-size:.9rem;color:var(--muted);margin:0">
+              Semua perubahan (tambah, ubah, hapus) ditulis ke <code>localStorage</code> di browser ini dan langsung tampil di
+              situs publik setelah halaman dimuat ulang. Tidak ada server atau database yang terlibat —
+              clearing data browser akan mengembalikan katalog ke data awal.
+            </p>
+          </div>
+        </section>
+
+        <!-- ===== Products view ===== -->
+        <section class="view" id="view-products" aria-labelledby="prod-title">
+          <header class="topbar">
+            <h1 id="prod-title">Produk</h1>
+            <div class="topbar-actions">
+              <button type="button" class="btn btn-primary" id="add-product-btn">+ Tambah Produk</button>
+            </div>
+          </header>
+
+          <div class="toolbar">
+            <input type="search" id="product-search" placeholder="Cari nama produk…" aria-label="Cari produk">
+            <select id="product-cat-filter" aria-label="Filter kategori">
+              <option value="all">Semua kategori</option>
+              <option value="Roti Tawar">Roti Tawar</option>
+              <option value="Roti Manis">Roti Manis</option>
+              <option value="Pastry">Pastry</option>
+              <option value="Kue Tradisional">Kue Tradisional</option>
+            </select>
+          </div>
+
+          <div id="products-state"></div>
+          <div class="table-scroll" id="products-table-wrap" hidden>
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Gambar</th>
+                  <th scope="col">Nama</th>
+                  <th scope="col">Kategori</th>
+                  <th scope="col">Harga</th>
+                  <th scope="col">Badge</th>
+                  <th scope="col">Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="products-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ===== Posts view ===== -->
+        <section class="view" id="view-posts" aria-labelledby="post-title">
+          <header class="topbar">
+            <h1 id="post-title">Artikel Blog</h1>
+            <div class="topbar-actions">
+              <button type="button" class="btn btn-primary" id="add-post-btn">+ Tulis Artikel</button>
+            </div>
+          </header>
+          <div id="posts-state"></div>
+          <div id="posts-list"></div>
+        </section>
+
+        <!-- ===== Data view ===== -->
+        <section class="view" id="view-data" aria-labelledby="data-title">
+          <header class="topbar">
+            <h1 id="data-title">Data Demo</h1>
+          </header>
+
+          <div class="panel">
+            <h2>Backup &amp; pemulihan</h2>
+            <p style="font-size:.9rem;color:var(--muted)">Ekspor seluruh produk dan artikel ke berkas JSON, atau pulihkan dari berkas ekspor sebelumnya.</p>
+            <div class="data-actions">
+              <button type="button" class="btn btn-primary" id="export-btn">Ekspor JSON</button>
+              <label class="btn btn-outline file-label">
+                Impor JSON
+                <input type="file" id="import-file" accept="application/json,.json" class="sr-only">
+              </label>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2>Reset data demo</h2>
+            <p style="font-size:.9rem;color:var(--muted)">Mengembalikan katalog dan artikel ke data contoh awal. Keranjang pengunjung juga dibersihkan.</p>
+            <button type="button" class="btn btn-danger" id="reset-btn">Reset ke Data Awal</button>
+          </div>
+
+          <div class="panel">
+            <h2>Info penyimpanan</h2>
+            <ul class="activity-list" id="storage-info"></ul>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/admin.js" defer></script>
+</body>
+</html>

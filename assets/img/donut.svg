@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustrasi donat gula">
+  <defs>
+    <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1CF9E"/><stop offset="1" stop-color="#D89B5C"/>
+    </linearGradient>
+    <linearGradient id="crust2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9B77C"/><stop offset="1" stop-color="#C98A4B"/>
+    </linearGradient>
+    <linearGradient id="choc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A5236"/><stop offset="1" stop-color="#5C3E2A"/>
+    </linearGradient>
+    <linearGradient id="icing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E08A68"/><stop offset="1" stop-color="#D87355"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="28" fill="#F6EDE0"/>
+  <ellipse cx="200" cy="232" rx="130" ry="18" fill="#E5D3B3" opacity="0.55"/>
+  <circle cx="200" cy="164" r="82" fill="#E8A95F"/>
+  <circle cx="200" cy="164" r="82" fill="url(#icing)" opacity="0.0"/>
+  <path d="M122 150 Q134 108 176 100 Q200 96 224 100 Q268 108 278 150 Q280 162 268 162 Q258 162 252 172 Q244 184 234 176 Q226 170 218 178 Q208 188 200 178 Q194 170 184 176 Q174 184 166 176 Q158 170 150 174 Q140 178 134 168 Q128 160 122 150 Z" fill="url(#icing)"/>
+  <circle cx="200" cy="164" r="30" fill="#F6EDE0"/>
+  <circle cx="200" cy="164" r="30" fill="none" stroke="#C98A4B" stroke-width="6" opacity="0.5"/>
+  <rect x="158" y="112" width="14" height="5" rx="2.5" fill="#FAF6EF" transform="rotate(24 165 114)"/>
+  <rect x="206" y="104" width="14" height="5" rx="2.5" fill="#8B865C" transform="rotate(-18 213 106)"/>
+  <rect x="244" y="126" width="14" height="5" rx="2.5" fill="#0F1B36" transform="rotate(40 251 128)"/>
+  <rect x="140" y="146" width="14" height="5" rx="2.5" fill="#FAF6EF" transform="rotate(-30 147 148)"/>
+  <rect x="258" y="158" width="14" height="5" rx="2.5" fill="#8B865C" transform="rotate(12 265 160)"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustrasi croissant">
+  <defs>
+    <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1CF9E"/><stop offset="1" stop-color="#D89B5C"/>
+    </linearGradient>
+    <linearGradient id="crust2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9B77C"/><stop offset="1" stop-color="#C98A4B"/>
+    </linearGradient>
+    <linearGradient id="choc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A5236"/><stop offset="1" stop-color="#5C3E2A"/>
+    </linearGradient>
+    <linearGradient id="icing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E08A68"/><stop offset="1" stop-color="#D87355"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="28" fill="#F6EDE0"/>
+  <ellipse cx="200" cy="232" rx="130" ry="18" fill="#E5D3B3" opacity="0.55"/>
+  <ellipse cx="118" cy="182" rx="46" ry="30" fill="url(#crust2)" transform="rotate(18 118 182)"/>
+  <ellipse cx="282" cy="182" rx="46" ry="30" fill="url(#crust2)" transform="rotate(-18 282 182)"/>
+  <ellipse cx="200" cy="172" rx="78" ry="50" fill="url(#crust)"/>
+  <path d="M162 134 Q146 172 162 210" fill="none" stroke="#C98A4B" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M200 122 Q192 172 200 222" fill="none" stroke="#C98A4B" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M238 134 Q254 172 238 210" fill="none" stroke="#C98A4B" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <ellipse cx="182" cy="146" rx="22" ry="9" fill="#FAE7C8" opacity="0.55" transform="rotate(-12 182 146)"/>
+</svg>
